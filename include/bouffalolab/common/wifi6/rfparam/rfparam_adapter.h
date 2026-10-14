@@ -59,7 +59,10 @@
 
 int32_t rfparam_init(uint32_t base_addr, void *rf_para, uint32_t apply_flag);
 
-struct wl_cfg_t *rfparam_cfg_get();
+struct wl_cfg_t *rfparam_cfg_get(void);
+/* Preserve the last successful APP RF configuration across LPFW handoffs. */
+uint8_t rfparam_init_mode_get(void);
+void rfparam_init_mode_set(uint8_t mode);
 int32_t rfparam_get_wlan_pwroffset_with_option(uint32_t base_addr,
 					       int8_t pwr_offset[14],
 					       uint8_t reload);
@@ -72,7 +75,7 @@ int32_t rfparam_get_bz_pwroffset_with_option(uint32_t base_addr,
 int32_t rfparam_get_cap_code_with_option(uint32_t base_addr,
 					 uint8_t *capcode_in,
 					 uint8_t *capcode_out, uint8_t reloasd);
-uint32_t rfparam_tlv_base_addr_get();
+uint32_t rfparam_tlv_base_addr_get(void);
 
 void rfparam_get_capcode(uint8_t *capcode_in, uint8_t *capcode_out);
 void rfparam_set_capcode(uint8_t capcode_in, uint8_t capcode_out);
