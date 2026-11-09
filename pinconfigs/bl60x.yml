@@ -319,27 +319,29 @@ pins:
       - [pwm, [ch2]]
       - [fem, [gpio2]]
       - [jtag, [tck]]
+
+# Internal Pins
   gpio23:
-    series: []
+    series: [602, 604]
     periph:
       - [sf1, [clk]]
   gpio24:
-    series: []
+    series: [602, 604]
     periph:
       - [sf1, [cs]]
   gpio25:
-    series: []
+    series: [602, 604]
     periph:
-      - [sf1, [d0]]
+      - [sf1, [d0, d3]]
   gpio26:
-    series: []
+    series: [602, 604]
     periph:
       - [sf1, [d1]]
   gpio27:
-    series: []
+    series: [602, 604]
     periph:
       - [sf1, [d2]]
   gpio28:
-    series: []
+    series: [602, 604]
     periph:
-      - [sf1, [d3]]
+      - [sf1, [d3, d0]]

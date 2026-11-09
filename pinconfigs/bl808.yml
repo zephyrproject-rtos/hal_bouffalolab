@@ -1153,3 +1153,34 @@ pins:
             - [jtag_m0, [tdi]]
             - [jtag_d0, [tdi]]
             - [clock_out1, [cam_ref, i2s_ref, clk_audio_adc, clk_audio_dac]]
+
+# Internal Pins, the data pins are likely 48, 49, 50, and 51 as they are setup for input
+    gpio46:
+        series: [808]
+        periph:
+            - [sf1, [clk]]
+
+    gpio47:
+        series: [808]
+        periph:
+            - [sf1, [cs]]
+
+    gpio48:
+        series: [808]
+        periph:
+            - [sf1, [d0, d3]]
+
+    gpio49:
+        series: [808]
+        periph:
+            - [sf1, [d1]]
+
+    gpio50:
+        series: [808]
+        periph:
+            - [sf1, [d2]]
+
+    gpio51:
+        series: [808]
+        periph:
+            - [sf1, [d3, d0]]

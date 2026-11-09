@@ -5938,4 +5938,36 @@
 #define GPIO45_CLOCK_OUT1_CLK_AUDIO_DAC \
 	BFLB_PINMUX(45, clock_out1, clk_audio_dac, periph)
 
+/* gpio46_sf1_clk */
+#define GPIO46_SF1_CLK \
+	BFLB_PINMUX(46, sf1, clk, periph)
+
+/* gpio47_sf1_cs */
+#define GPIO47_SF1_CS \
+	BFLB_PINMUX(47, sf1, cs, periph)
+
+/* gpio48_sf1_d0 */
+#define GPIO48_SF1_D0 \
+	BFLB_PINMUX(48, sf1, d0, periph)
+
+/* gpio48_sf1_d3 */
+#define GPIO48_SF1_D3 \
+	BFLB_PINMUX(48, sf1, d3, periph)
+
+/* gpio49_sf1_d1 */
+#define GPIO49_SF1_D1 \
+	BFLB_PINMUX(49, sf1, d1, periph)
+
+/* gpio50_sf1_d2 */
+#define GPIO50_SF1_D2 \
+	BFLB_PINMUX(50, sf1, d2, periph)
+
+/* gpio51_sf1_d3 */
+#define GPIO51_SF1_D3 \
+	BFLB_PINMUX(51, sf1, d3, periph)
+
+/* gpio51_sf1_d0 */
+#define GPIO51_SF1_D0 \
+	BFLB_PINMUX(51, sf1, d0, periph)
+
 #endif /* DT_BINDINGS_PINCTRL_BFLB_BL808X_PINCTRL_H_ */
