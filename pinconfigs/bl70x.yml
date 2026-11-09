@@ -569,32 +569,33 @@ pins:
             - [fem, [gpio1]]
             - [qdec1, [b]]
 
+# Internal Pins, somewhat 'shared' with SF2 when internal
     gpio32:
-        series: []
+        series: [702, 704, 706]
         periph:
             - [sf3, [d0]]
 
     gpio33:
-        series: []
+        series: [702, 704, 706]
         periph:
             - [sf3, [d2]]
 
     gpio34:
-        series: []
+        series: [702, 704, 706]
         periph:
             - [sf3, [d1]]
 
     gpio35:
-        series: []
+        series: [702, 704, 706]
         periph:
             - [sf3, [cs]]
 
     gpio36:
-        series: []
+        series: [702, 704, 706]
         periph:
             - [sf3, [clk]]
 
     gpio37:
-        series: []
+        series: [702, 704, 706]
         periph:
             - [sf3, [d3]]

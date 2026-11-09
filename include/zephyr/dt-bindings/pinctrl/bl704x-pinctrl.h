@@ -1926,4 +1926,28 @@
 #define GPIO28_QDEC0_B \
 	BFLB_PINMUX(28, qdec0, b, periph)
 
+/* gpio32_sf3_d0 */
+#define GPIO32_SF3_D0 \
+	BFLB_PINMUX(32, sf3, d0, periph)
+
+/* gpio33_sf3_d2 */
+#define GPIO33_SF3_D2 \
+	BFLB_PINMUX(33, sf3, d2, periph)
+
+/* gpio34_sf3_d1 */
+#define GPIO34_SF3_D1 \
+	BFLB_PINMUX(34, sf3, d1, periph)
+
+/* gpio35_sf3_cs */
+#define GPIO35_SF3_CS \
+	BFLB_PINMUX(35, sf3, cs, periph)
+
+/* gpio36_sf3_clk */
+#define GPIO36_SF3_CLK \
+	BFLB_PINMUX(36, sf3, clk, periph)
+
+/* gpio37_sf3_d3 */
+#define GPIO37_SF3_D3 \
+	BFLB_PINMUX(37, sf3, d3, periph)
+
 #endif /* DT_BINDINGS_PINCTRL_BFLB_BL704X_PINCTRL_H_ */

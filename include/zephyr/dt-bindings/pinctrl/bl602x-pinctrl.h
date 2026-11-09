@@ -954,4 +954,36 @@
 #define GPIO22_JTAG_TCK \
 	BFLB_PINMUX(22, jtag, tck, periph)
 
+/* gpio23_sf1_clk */
+#define GPIO23_SF1_CLK \
+	BFLB_PINMUX(23, sf1, clk, periph)
+
+/* gpio24_sf1_cs */
+#define GPIO24_SF1_CS \
+	BFLB_PINMUX(24, sf1, cs, periph)
+
+/* gpio25_sf1_d0 */
+#define GPIO25_SF1_D0 \
+	BFLB_PINMUX(25, sf1, d0, periph)
+
+/* gpio25_sf1_d3 */
+#define GPIO25_SF1_D3 \
+	BFLB_PINMUX(25, sf1, d3, periph)
+
+/* gpio26_sf1_d1 */
+#define GPIO26_SF1_D1 \
+	BFLB_PINMUX(26, sf1, d1, periph)
+
+/* gpio27_sf1_d2 */
+#define GPIO27_SF1_D2 \
+	BFLB_PINMUX(27, sf1, d2, periph)
+
+/* gpio28_sf1_d3 */
+#define GPIO28_SF1_D3 \
+	BFLB_PINMUX(28, sf1, d3, periph)
+
+/* gpio28_sf1_d0 */
+#define GPIO28_SF1_D0 \
+	BFLB_PINMUX(28, sf1, d0, periph)
+
 #endif /* DT_BINDINGS_PINCTRL_BFLB_BL602X_PINCTRL_H_ */

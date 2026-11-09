@@ -375,32 +375,33 @@ pins:
             - [pwm1, [ch0]]
             - [jtag, [tdo]]
 
+# Internal Pins, real order is not published anywhere.
     gpio32:
-        series: []
+        series: [702l, 704l]
         periph:
             - [sf1, [d0, d3]]
 
     gpio33:
-        series: []
+        series: [702l, 704l]
         periph:
             - [sf1, [d2, cs, clk]]
 
     gpio34:
-        series: []
+        series: [702l, 704l]
         periph:
             - [sf1, [d1, d2, cs]]
 
     gpio35:
-        series: []
+        series: [702l, 704l]
         periph:
             - [sf1, [cs, d2, d1]]
 
     gpio36:
-        series: []
+        series: [702l, 704l]
         periph:
             - [sf1, [clk, cs, d2]]
 
     gpio37:
-        series: []
+        series: [702l, 704l]
         periph:
             - [sf1, [d3, d0]]
