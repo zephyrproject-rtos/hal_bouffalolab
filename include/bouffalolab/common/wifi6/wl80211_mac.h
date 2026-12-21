@@ -30,7 +30,7 @@ struct wl80211_mac_tx_desc {
     STAILQ_ENTRY(wl80211_mac_tx_desc) entries;
 
     /* tx done callback */
-    void (*txdone_cb)(void *);
+    void (*txdone_cb)(void *opaque, bool is_success);
     void *opaque;
 
     /* driver specified descriptor (macsw) */
@@ -146,9 +146,10 @@ int wl80211_mac_inject_frame(struct wl80211_inject_frame_params *params);
 struct wl80211_tx_header;
 #define WL80211_MAC_TX_FLAG_MGMT 0x1
 int wl80211_mac_tx(uint8_t vif_type, struct wl80211_tx_header *desc, unsigned int flags, struct iovec *seg, int seg_cnt,
-                   void *txdone_cb, void *opaque);
+                   void (*txdone_cb)(void *opaque, bool is_success), void *opaque);
 
 void wl80211_mac_rx_free(void *info);
+void wl80211_mac_rx_flow_dump(void);
 
 /**********************/
 /* 驱动专用接口和变量 */

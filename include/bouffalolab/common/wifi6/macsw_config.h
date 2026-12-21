@@ -15,6 +15,7 @@
 #define CFG_COEX
 #define CFG_BCN
 #define CFG_AGG
+#define CFG_HT
 
 #define CFG_VIF_MAX 2
 #define CFG_STA_MAX 4
@@ -29,14 +30,9 @@
 #define CFG_MU_CNT 1
 #define CFG_KEYCFG
 #define CFG_P2P 0
-#define CFG_P2P_GO
+#define CFG_P2P_GO 0
 #define CFG_BWLEN
 #define CFG_HE
-
-#define CFG_TWT 8
-#define CFG_BARX 2
-#define CFG_BATX 1
-#define CFG_REORD_BUF 12
 
 #define CFG_UF 1
 #define CFG_MFP 1
@@ -79,9 +75,6 @@
 /* #define CFG_LPM */
 #undef CFG_LPM
 /* #define CFG_HE_TB ?? */
-#ifndef RC_EZ23Q4
-#define RC_EZ23Q4 0
-#endif
 
 #ifndef RC_EZ23Q4_BCN
 #define RC_EZ23Q4_BCN 0
@@ -119,24 +112,6 @@
 #define BL_HD_RETRY_MAX 0
 #endif
 /* hacks end */
-
-/* coex */
-#ifndef CONFIG_COEX_BT_MODE
-#define CONFIG_COEX_BT_MODE 0
-#endif
-
-#ifndef CONFIG_COEX_WIFI_MODE
-#define CONFIG_COEX_WIFI_MODE 0
-#endif
-
-#ifndef CONFIG_COEX_THREAD_MOD
-#define CONFIG_COEX_THREAD_MOD 0
-#endif
-
-#ifndef CONFIG_COEX_TDMA_NONE
-#define CONFIG_COEX_TDMA_NONE 0
-#endif
-/* coex end */
 
 /* linkage feature control */
 #define MACSW_LINKSTAGE_CONF(f) \
